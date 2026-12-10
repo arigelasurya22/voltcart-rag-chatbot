@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "EC-101",
+    "topic": "Shipping & Delivery",
+    "query": "How long does standard and express shipping take for domestic orders?",
+    "resolution": "Standard shipping takes 3 to 5 business days across all metro and tier-2 cities, while Express Priority shipping delivers within 24 to 48 hours for orders placed before 2:00 PM IST.",
+    "team": "Logistics Desk"
+  },
+  {
+    "ticket_id": "EC-102",
+    "topic": "Shipping & Delivery",
+    "query": "Is there a minimum cart value for free delivery?",
+    "resolution": "Orders with a cart value of INR 999 or above qualify for free standard shipping. Orders below INR 999 incur a flat shipping fee of INR 79.",
+    "team": "Logistics Desk"
+  },
+  {
+    "ticket_id": "EC-103",
+    "topic": "Returns & Refunds",
+    "query": "What is the return window for electronics and smart wearables?",
+    "resolution": "Smartphones, laptops, and smartwatches carry a 7-day replacement-only window for manufacturing defects. Audio accessories and peripherals have a 10-day return or refund window if returned in original sealed packaging.",
+    "team": "Returns Cell"
+  },
+  {
+    "ticket_id": "EC-104",
+    "topic": "Returns & Refunds",
+    "query": "How many days does it take to receive a refund after product pickup?",
+    "resolution": "Once the returned item passes warehouse quality inspection, UPI and wallet refunds are credited within 24 hours, whereas credit card and net banking refunds take 5 to 7 business days.",
+    "team": "Finance & Refunds"
+  },
+  {
+    "ticket_id": "EC-105",
+    "topic": "Payments & EMI",
+    "query": "Which payment methods and No-Cost EMI options are supported?",
+    "resolution": "We accept UPI, RuPay, Visa, Mastercard, Net Banking, and Cash on Delivery up to INR 15,000. No-Cost EMI for 3, 6, and 9 months is available on orders above INR 5,000 using HDFC, ICICI, SBI, and Axis credit cards.",
+    "team": "Payments Desk"
+  },
+  {
+    "ticket_id": "EC-106",
+    "topic": "Payments & EMI",
+    "query": "Why did my UPI payment fail even though the amount was debited?",
+    "resolution": "If an amount is debited during a failed UPI transaction, the banking gateway automatically reverses the funds to your source bank account within 48 business hours without requiring manual intervention.",
+    "team": "Payments Desk"
+  },
+  {
+    "ticket_id": "EC-107",
+    "topic": "Warranty & Repairs",
+    "query": "How do I claim brand warranty for a defective gadget bought on the store?",
+    "resolution": "Download the GST tax invoice from the My Orders section and visit any authorized brand service center. All flagship electronics include a 1-year manufacturer warranty covering hardware malfunctions.",
+    "team": "Warranty Support"
+  },
+  {
+    "ticket_id": "EC-108",
+    "topic": "Warranty & Repairs",
+    "query": "What does the Accidental Damage Protection plan cover?",
+    "resolution": "The 1-year Accidental Damage Protection plan covers cracked screens, liquid spills, and power surge damage with zero deductible for up to two repair claims per year.",
+    "team": "Warranty Support"
+  },
+  {
+    "ticket_id": "EC-109",
+    "topic": "Membership & Loyalty",
+    "query": "What are the benefits of the VoltPlus Prime membership?",
+    "resolution": "VoltPlus Prime costs INR 499 per year and includes unlimited free next-day delivery, 5% cashback as VoltCoins on every purchase, and 24-hour early access to festive flash sales.",
+    "team": "Loyalty Team"
+  },
+  {
+    "ticket_id": "EC-110",
+    "topic": "Membership & Loyalty",
+    "query": "When do earned VoltCoins expire and how can I redeem them?",
+    "resolution": "VoltCoins remain valid for 180 days from the date of credit. One VoltCoin equals INR 1 and can be redeemed for up to 20% of the payable cart value on future orders.",
+    "team": "Loyalty Team"
+  },
+  {
+    "ticket_id": "EC-111",
+    "topic": "Product Specs",
+    "query": "What are the battery life and water resistance specs of the AeroBuds Pro X?",
+    "resolution": "AeroBuds Pro X earbuds provide 8 hours of playback on a single charge and 36 hours total with the wireless charging case. They feature an IPX5 sweat and splash resistance rating.",
+    "team": "Product Catalog"
+  },
+  {
+    "ticket_id": "EC-112",
+    "topic": "Product Specs",
+    "query": "Does the NovaBook Air 14 support Thunderbolt 4 and external 4K monitors?",
+    "resolution": "Yes, the NovaBook Air 14 is equipped with two Thunderbolt 4 USB-C ports supporting 65W Power Delivery and dual 4K external monitors at 60Hz refresh rate.",
+    "team": "Product Catalog"
+  },
+  {
+    "ticket_id": "EC-113",
+    "topic": "Order Management",
+    "query": "Can I change my delivery address after placing an order?",
+    "resolution": "Delivery address changes are allowed only before the package status changes to Shipped. Once dispatched from the fulfillment center, the destination pin code cannot be modified.",
+    "team": "Order Operations"
+  },
+  {
+    "ticket_id": "EC-114",
+    "topic": "Order Management",
+    "query": "How do I cancel an order that has already been shipped?",
+    "resolution": "If an order is already in transit, you can refuse delivery at your doorstep when the courier arrives. The package will return to our hub and a full refund will be initiated automatically.",
+    "team": "Order Operations"
+  },
+  {
+    "ticket_id": "EC-115",
+    "topic": "Exchange Program",
+    "query": "How does the old smartphone exchange program work?",
+    "resolution": "Select the Exchange Device option on the product page and enter your old phone's IMEI number for an instant quote. The courier verifies screen condition and power-on status at delivery before handing over the new phone.",
+    "team": "Trade-In Desk"
+  },
+  {
+    "ticket_id": "EC-116",
+    "topic": "B2B & GST",
+    "query": "Can business buyers claim GST input tax credit on bulk purchases?",
+    "resolution": "Yes, enter your valid 15-digit GSTIN at checkout before completing payment to receive a B2B GST-compliant tax invoice eligible for input tax credit.",
+    "team": "Enterprise Billing"
+  },
+  {
+    "ticket_id": "EC-117",
+    "topic": "Security & Account",
+    "query": "How do I enable two-factor authentication on my store account?",
+    "resolution": "Go to Account Settings, select Security & Login, and enable Two-Factor Authentication using an authenticator app or SMS OTP verification.",
+    "team": "Account Security"
+  },
+  {
+    "ticket_id": "EC-118",
+    "topic": "Gift Cards",
+    "query": "Are digital gift cards refundable or transferable to a bank account?",
+    "resolution": "Digital gift cards are non-refundable, cannot be redeemed for cash or bank transfers, and remain valid for 12 months from the date of issue.",
+    "team": "Payments Desk"
+  },
+  {
+    "ticket_id": "EC-119",
+    "topic": "Installation",
+    "query": "Do large appliances like smart TVs include free wall-mount installation?",
+    "resolution": "Smart TVs 43 inches and above include complimentary brand-authorized wall-mount installation within 48 hours of delivery. Fixed wall brackets are included inside the retail box.",
+    "team": "Installation Team"
+  },
+  {
+    "ticket_id": "EC-120",
+    "topic": "Customer Support",
+    "query": "What are the live customer support operating hours?",
+    "resolution": "Live chat and phone support operate from 8:00 AM to 11:00 PM IST, seven days a week, while automated order tracking is available 24/7.",
+    "team": "Support Desk"
+  }
+]
